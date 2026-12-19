@@ -23,6 +23,3 @@ featured: false
 - 作者：doorlessai
 - 源链接：https://github.com/doorlessai/explainer-video
 
-## 我的备注
-
-2026-12-16 装上实测，132 种风格可列。我点名试过 finance-diorama-3d 做庞氏骗局 30 秒样片，微缩场景叙事很对财经历史题材。

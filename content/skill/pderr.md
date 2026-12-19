@@ -24,6 +24,3 @@ featured: false
 - 源链接：https://github.com/feichanggege/pderr-short-video-skill
 - 安装：`npx clawdhub install pderr-short-video-skill`
 
-## 我的备注
-
-2026-12-09 装上，试写过 AI 股泡沫稿，审查环节确实能挑出没依据的说法。

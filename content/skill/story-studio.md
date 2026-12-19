@@ -14,4 +14,4 @@ featured: false
 
 **怎么用**：`git clone https://github.com/konlu/story-studio.git ~/.claude/skills/story-studio`
 
-**注意**：和我现有的视频流水线重叠，先收藏看思路，不急着装。
+**注意**：流程比较重，已经有自己视频流水线的人可以先看思路再决定装不装。

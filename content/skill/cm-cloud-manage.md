@@ -23,6 +23,3 @@ featured: false
 - 作者：SkillHub 上的 @org-vt43r0t0
 - 源链接：https://skillhub.cn （搜 cm-cloud-manage）
 
-## 我的备注
-
-2026-10-13 经 SkillHub 安装并授权。每次调用有几秒固定开销，跨洋访问偶发超时，重试一般能过。

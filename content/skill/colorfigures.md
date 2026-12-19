@@ -23,6 +23,3 @@ featured: false
 - 作者：April Zhu
 - 源链接：https://april-zhu.com/colorfigures （MIT）
 
-## 我的备注
-
-2026-10-26 装上，做了水壶测试图：加水、开关、倒水、烧到 100°C 自动断电都实测通过。

@@ -24,6 +24,3 @@ featured: false
 - 源链接：https://github.com/alchaincyf/huashu-art-motion （MIT）
 - 安装：`npx skills add alchaincyf/huashu-art-motion`
 
-## 我的备注
-
-2026-10-10 装上，《大模型为什么越做越大就越强》185 秒成片就是它逐镜渲染的。

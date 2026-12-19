@@ -23,6 +23,3 @@ featured: false
 - 作者：dotslashsimran（simcraft 项目）
 - 源链接：https://github.com/dotslashsimran/simcraft （MIT）
 
-## 我的备注
-
-2026-11-15 装上，试渲过赣州雨夜夜市街，循环无跳切；无显卡时软渲染偏慢。

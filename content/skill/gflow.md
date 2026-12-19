@@ -24,6 +24,3 @@ featured: false
 - 源链接：https://github.com/ffroliva/gflow-cli
 - 安装：`uv tool install gflow-cli`
 
-## 我的备注
-
-2026-11-25 装上。注意它是非官方实现，Flow 改版时可能要等更新。

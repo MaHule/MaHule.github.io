@@ -23,6 +23,3 @@ featured: false
 - 作者：modoojunko
 - 源链接：https://github.com/modoojunko/awesome-novel-agent （AGPL-3.0）
 
-## 我的备注
-
-2026-10-15 装上，我的仙侠连载《守墓少年：我挖出了混沌血脉》就是用它写的，已写完两卷。

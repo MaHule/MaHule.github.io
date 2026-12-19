@@ -18,4 +18,4 @@ featured: true
 - 或通用装法：`npx skills add bradautomates/claude-video -g --skill watch`
 - 依赖 Python 3.10+、ffmpeg、yt-dlp
 
-**适合我**：拆抖音/B站爆款的结构和钩子，复盘自己成片的节奏问题。
+**适合谁**：想拆抖音/B站爆款结构和钩子、复盘自己成片节奏问题的人。

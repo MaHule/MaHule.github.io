@@ -23,6 +23,3 @@ featured: false
 - 作者：xikhar
 - 源链接：https://github.com/xikhar/papercraft （MIT）
 
-## 我的备注
-
-2026-11-28 装上，拿赣州古城试过静帧，纸艺质感很好。

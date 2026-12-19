@@ -23,6 +23,3 @@ featured: false
 - 作者：escape9th
 - 源链接：https://github.com/escape9th/x-post-reader （MIT）
 
-## 我的备注
-
-2026-12-16 装上实测：评论区、原图原视频直链都通，X 素材不用再走付费接口。

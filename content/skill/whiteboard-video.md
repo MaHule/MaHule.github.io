@@ -23,6 +23,3 @@ featured: false
 - 作者：trustfuture（simon-skills 合集）
 - 源链接：https://github.com/trustfuture/simon-skills
 
-## 我的备注
-
-2026-10-11 装上，是我白板讲 AI/经济/金融/网安等多个系列的主力流水线，已出几十期。

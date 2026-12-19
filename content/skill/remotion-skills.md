@@ -24,6 +24,3 @@ Remotion（用 React 代码做视频的框架）**官方维护的 Agent Skills �
 - 源链接：https://github.com/remotion-dev/skills
 - 安装：`npx skills add remotion-dev/skills`，或在 Remotion 项目里 `npx remotion skills add`
 
-## 我的备注
-
-2026-10-10 装上，数据图表、城市、历史类视频都在用。

@@ -23,6 +23,3 @@ featured: false
 - 作者：wheresryan22
 - 源链接：https://github.com/wheresryan22/anatomy （MIT）
 
-## 我的备注
-
-2026-10-26 装上并自检通过，示例构建正常。

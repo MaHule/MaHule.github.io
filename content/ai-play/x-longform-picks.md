@@ -10,7 +10,7 @@ tags: ["长文","Agent","工作流"]
 featured: false
 ---
 
-从 X榜单长文榜近 7 天 AI 编程类里，按和我的日常（做视频、选题、自动化）相关度挑的：
+从 X榜单长文榜近 7 天 AI 编程类里，按做视频、选题、自动化的相关度挑的：
 
 - **一人爆款工作台**：知识猫《Antigravity+Gemini+开源 popost 从零搭建》https://x.com/GeekCatX/status/2133515477662253513
 - **自动出片**：Zai Hexx《20 个 Skill 和 37 个开源外挂全装进 Muse，手机一键 24 小时自动出片》https://x.com/zaihexx/status/2131949334654685559

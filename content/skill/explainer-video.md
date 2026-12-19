@@ -23,6 +23,3 @@ featured: false
 - 作者：szb123（公开分享的 skill 文件）
 - 源链接：https://szb123.com/files/science-video-skill.md
 
-## 我的备注
-
-2026-10-26 装上，水壶「怎么知道水开了」是它的测试题。

@@ -14,4 +14,4 @@ featured: true
 
 **怎么用**：`/plugin marketplace add mvanhorn/last30days-skill` 或 `npx skills add mvanhorn/last30days-skill -g`，触发 `/last30days 话题`。X/YouTube/TikTok 部分需要配 key。
 
-**适合我**：做新选题前先看海外在聊什么、角度有没有被用烂。
+**适合谁**：做新选题前想先看海外在聊什么、角度有没有被用烂的人。

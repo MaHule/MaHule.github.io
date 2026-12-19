@@ -14,4 +14,4 @@ featured: true
 
 **怎么用**：`npx skills add alchaincyf/nuwa-skill`，然后说「蒸馏一个段永平」，或直接用现成的视角审稿。
 
-**适合我**：稿子写完换个视角挑毛病，比如用 MrBeast 的眼光看开头钩子够不够狠。
+**适合谁**：稿子写完想换个视角挑毛病的人，比如用 MrBeast 的眼光看开头钩子够不够狠。
