@@ -1,14 +1,21 @@
 {{ define "main" }}
 <section class="hero">
-  <p class="hero-kicker">AI 收藏夹 · 持续更新</p>
-  <h1>每天进步<span class="accent">一点点</span></h1>
+  <div class="hero-blob" aria-hidden="true"></div>
+  <p class="hero-issue"><span>AI 收藏志</span><span class="rule"></span><span>EST. 2026 · 持续更新</span></p>
+  <h1>每天进步<br><span class="accent">一点点</span><span class="hero-dot">。</span></h1>
   <p class="hero-sub">{{ .Site.Params.tagline }}。看到好玩的、好用的，先收进来，验证过再写成笔记。</p>
+  <p class="hero-vertical" aria-hidden="true">一小步 · AI 收藏夹</p>
   <div class="hero-stats">
     <span><strong>{{ sub (len .Site.RegularPages) 1 }}</strong> 篇收藏</span>
     <span><strong>5</strong> 个分类</span>
     <span>🧩 Skill · 🔌 MCP · 🎨 文生图 · 🎬 文生视频 · ✨ AI 玩法</span>
   </div>
 </section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span>🧩 SKILL</span><span>✦</span><span>🔌 MCP</span><span>✦</span><span>🎨 文生图提示词</span><span>✦</span><span>🎬 文生视频提示词</span><span>✦</span><span>✨ AI 玩法</span><span>✦</span>
+  <span>🧩 SKILL</span><span>✦</span><span>🔌 MCP</span><span>✦</span><span>🎨 文生图提示词</span><span>✦</span><span>🎬 文生视频提示词</span><span>✦</span><span>✨ AI 玩法</span><span>✦</span>
+</div></div>
 
 <section class="toolbar">
   <div class="chips" id="chips">
@@ -34,6 +41,7 @@
     <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
     <p>{{ .Description }}</p>
     <div class="card-meta">
+      <span class="card-arrow">阅读 →</span>
       <time>{{ .Date.Format "2006-01-02" }}</time>
       {{ range .Params.tags }}<span class="tag">#{{ . }}</span>{{ end }}
     </div>
