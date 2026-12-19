@@ -2,9 +2,8 @@
 
 Hugo 静态博客，部署在 GitHub Pages：https://mahule.github.io/
 
-保存收集到的有趣 Skill、MCP、文生图/文生视频提示词，和 AI 的各种玩法。
+四个栏目：Skill、MCP、提示词（文生图/文生视频/其他有用）、AI 玩法。每个栏目内再按 subcategory 分类筛选。
 
 ## 加收藏
 
-在对应分类目录新建 Markdown：`content/skill/`、`content/mcp/`、`content/image-prompts/`、`content/video-prompts/`、`content/ai-play/`。
-推送到 `master`，GitHub Actions 自动构建发布。格式照抄已有文章的 front matter。
+在对应栏目目录新建 Markdown：`content/skill/`、`content/mcp/`、`content/prompts/`、`content/ai-play/`，front matter 写好 category 与 subcategory。推送到 `master`，GitHub Actions 自动构建发布。

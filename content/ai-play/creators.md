@@ -3,6 +3,7 @@ title: "值得关注的 AI 达人清单"
 date: 2026-12-19
 draft: false
 category: "AI 玩法"
+subcategory: "达人信息源"
 icon: "👥"
 description: "分享 Skill、MCP、提示词和 AI 玩法的中文与英文达人，找新收藏先看他们。"
 tags: ["达人","信息源"]

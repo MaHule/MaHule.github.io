@@ -3,6 +3,7 @@ title: "last30days：30 天热点一键研究"
 date: 2026-12-19
 draft: false
 category: "Skill"
+subcategory: "研究选题"
 icon: "🗞️"
 description: "Reddit/X/YouTube/TikTok/HN/Polymarket 最近 30 天在聊什么，一份简报讲清。选题雷达的海外补充源。"
 tags: ["选题","热点","研究"]

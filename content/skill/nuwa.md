@@ -3,6 +3,7 @@ title: "女娲 nuwa-skill：蒸馏一个人的思维"
 date: 2026-12-19
 draft: false
 category: "Skill"
+subcategory: "思维工具"
 icon: "🧬"
 description: "把芒格、费曼、MrBeast、张一鸣等人的心智模型蒸馏成 skill，拿来当审稿视角。"
 tags: ["思维模型","审稿"]

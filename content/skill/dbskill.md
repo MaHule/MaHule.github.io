@@ -3,6 +3,7 @@ title: "dbskill：中文内容诊断工具箱"
 date: 2026-12-19
 draft: false
 category: "Skill"
+subcategory: "内容创作"
 icon: "🩺"
 description: "40 个中文 skill：判选题价值、查标题封面开头、看逐字稿哪里观众会划走、发布风险检查。"
 tags: ["中文内容","选题","标题"]

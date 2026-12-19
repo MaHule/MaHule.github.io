@@ -5,8 +5,8 @@
   <p class="hero-sub">{{ .Site.Params.tagline }}。看到好玩的、好用的，先收进来，验证过再写成笔记。</p>
   <div class="hero-stats">
     <span><strong>{{ sub (len .Site.RegularPages) 1 }}</strong> 篇收藏</span>
-    <span><strong>5</strong> 个分类</span>
-    <span>🧩 Skill · 🔌 MCP · 🎨 文生图 · 🎬 文生视频 · ✨ AI 玩法</span>
+    <span><strong>4</strong> 个栏目</span>
+    <span>🧩 Skill · 🔌 MCP · 💬 提示词 · ✨ AI 玩法</span>
   </div>
 </section>
 
@@ -15,8 +15,7 @@
     <button class="chip active" data-filter="all">全部</button>
     <button class="chip" data-filter="Skill">🧩 Skill</button>
     <button class="chip" data-filter="MCP">🔌 MCP</button>
-    <button class="chip" data-filter="文生图提示词">🎨 文生图提示词</button>
-    <button class="chip" data-filter="文生视频提示词">🎬 文生视频提示词</button>
+    <button class="chip" data-filter="提示词">💬 提示词</button>
     <button class="chip" data-filter="AI 玩法">✨ AI 玩法</button>
   </div>
   <input id="search" type="search" placeholder="搜索收藏…（如 Seedance、MCP）" aria-label="搜索收藏">
@@ -25,10 +24,10 @@
 <section class="card-grid" id="cards">
   {{ range sort .Site.RegularPages.ByDate.Reverse "Params.featured" "desc" }}
   {{ if ne .RelPermalink "/about/" }}
-  <article class="card" data-category="{{ .Params.category }}" data-text="{{ .Title }} {{ .Description }} {{ delimit (.Params.tags | default slice) " " }}">
+  <article class="card" data-category="{{ .Params.category }}" data-text="{{ .Title }} {{ .Params.subcategory }} {{ .Description }} {{ delimit (.Params.tags | default slice) " " }}">
     <div class="card-top">
       <span class="card-icon">{{ .Params.icon | default "📌" }}</span>
-      <span class="badge" data-cat="{{ .Params.category }}">{{ .Params.category }}</span>
+      <span class="badge" data-cat="{{ .Params.category }}">{{ .Params.category }}</span>{{ with .Params.subcategory }}<span class="badge badge-sub">{{ . }}</span>{{ end }}
       {{ if .Params.featured }}<span class="badge badge-star">★ 精选</span>{{ end }}
     </div>
     <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>

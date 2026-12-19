@@ -3,6 +3,7 @@ title: "博客重新开张：我的 AI 收藏夹"
 date: 2026-12-19
 draft: false
 category: "AI 玩法"
+subcategory: "开篇"
 icon: "👣"
 description: "旧博客换成新站。以后这里专门保存收集到的有趣 Skill、MCP、文生图/文生视频提示词，和 AI 的各种玩法。"
 tags: ["开篇"]

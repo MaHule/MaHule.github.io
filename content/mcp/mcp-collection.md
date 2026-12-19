@@ -3,6 +3,7 @@ title: "MCP 收藏：贵精不贵多"
 date: 2026-12-19
 draft: false
 category: "MCP"
+subcategory: "合集总表"
 icon: "🔌"
 description: "MCP 常驻 3–5 个就够，每个都吃工具 schema。收集到的几个和挑选原则。"
 tags: ["清单","原则"]

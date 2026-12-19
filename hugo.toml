@@ -22,21 +22,17 @@ summaryLength = 40
   url = "/mcp/"
   weight = 3
 [[menu.main]]
-  name = "文生图提示词"
-  url = "/image-prompts/"
+  name = "提示词"
+  url = "/prompts/"
   weight = 4
-[[menu.main]]
-  name = "文生视频提示词"
-  url = "/video-prompts/"
-  weight = 5
 [[menu.main]]
   name = "AI 玩法"
   url = "/ai-play/"
-  weight = 6
+  weight = 5
 [[menu.main]]
   name = "关于"
   url = "/about/"
-  weight = 7
+  weight = 6
 
 [markup.goldmark.renderer]
   unsafe = true

@@ -3,6 +3,7 @@ title: "claude-video：让 AI 看懂视频"
 date: 2026-12-19
 draft: false
 category: "Skill"
+subcategory: "内容创作"
 icon: "👀"
 description: "下载+抽帧+转写喂给模型，拆爆款结构、复盘自己的成片。做视频的人最值得先装的一个。"
 tags: ["视频","拆解"]

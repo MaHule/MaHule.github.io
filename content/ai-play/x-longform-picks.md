@@ -3,6 +3,7 @@ title: "X 长文精读候选（2026-12-19）"
 date: 2026-12-19
 draft: false
 category: "AI 玩法"
+subcategory: "长文精读"
 icon: "📚"
 description: "从 X榜单 AI 编程长文里挑的精读候选：一人爆款工作台、自动出片、Agent 实战技巧、多 Agent 指挥。"
 tags: ["长文","Agent","工作流"]

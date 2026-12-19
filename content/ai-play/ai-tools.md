@@ -3,6 +3,7 @@ title: "AI 效率工具收藏"
 date: 2026-12-19
 draft: false
 category: "AI 玩法"
+subcategory: "效率工具"
 icon: "🛠️"
 description: "Obsidian 网页剪藏+AI 提取、token 成本监控、跨工具同步 skill、免费资源导航四件套。"
 tags: ["效率","工具"]

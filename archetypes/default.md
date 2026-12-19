@@ -3,6 +3,7 @@ title: "{{ replace .File.ContentBaseName "-" " " | title }}"
 date: {{ .Date }}
 draft: true
 category: "AI 玩法"
+subcategory: ""
 icon: "📌"
 description: ""
 tags: []
