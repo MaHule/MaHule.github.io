@@ -1,13 +1,21 @@
 {{ define "main" }}
-<h1>{{ .Title }}</h1>
-{{ .Content }}
-<ul class="post-list">
+<section class="page-head">
+  <h1>{{ .Params.icon }} {{ .Title }}</h1>
+  {{ with .Description }}<p class="hero-sub">{{ . }}</p>{{ end }}
+  {{ .Content }}
+</section>
+<section class="card-grid">
   {{ range .Pages.ByDate.Reverse }}
-  <li>
-    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
-    {{ with .Summary }}<p>{{ . | plainify | truncate 120 }}</p>{{ end }}
-  </li>
+  <article class="card">
+    <div class="card-top">
+      <span class="card-icon">{{ .Params.icon | default "📌" }}</span>
+      <span class="badge" data-cat="{{ .Params.category }}">{{ .Params.category }}</span>
+      {{ if .Params.featured }}<span class="badge badge-star">★ 精选</span>{{ end }}
+    </div>
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p>{{ .Description }}</p>
+    <div class="card-meta"><time>{{ .Date.Format "2006-01-02" }}</time>{{ range .Params.tags }}<span class="tag">#{{ . }}</span>{{ end }}</div>
+  </article>
   {{ end }}
-</ul>
+</section>
 {{ end }}
