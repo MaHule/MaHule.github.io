@@ -11,5 +11,6 @@
   {{ with .Params.image }}<img class="post-cover" src="{{ . }}" alt="{{ $.Title }}">{{ end }}
   <div class="post-body">{{ .Content }}</div>
   <p class="back"><a href="{{ .Site.Home.RelPermalink }}">← 回到收藏夹</a></p>
+  {{ partial "reward.html" . }}
 </article>
 {{ end }}
