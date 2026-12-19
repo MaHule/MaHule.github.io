@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<rect width="1200" height="600" fill="#faf6ef"/><rect width="1200" height="16" fill="#d97706"/>
+<rect x="90" y="120" width="380" height="230" rx="22" fill="#fff" stroke="#d97706" stroke-width="6"/>
+<circle cx="140" cy="165" r="11" fill="#e4572e"/><circle cx="178" cy="165" r="11" fill="#e8b93e"/><circle cx="216" cy="165" r="11" fill="#2f9e44"/>
+<rect x="125" y="205" width="310" height="52" rx="26" fill="#fef3c7"/>
+<text x="280" y="240" text-anchor="middle" font-family="monospace" font-size="30" fill="#92400e">yourname.loc.cc</text>
+<rect x="150" y="290" width="260" height="22" rx="11" fill="#e5ddd0"/><rect x="185" y="328" width="190" height="22" rx="11" fill="#e5ddd0"/>
+<path d="M500 235 H610" stroke="#d97706" stroke-width="8" stroke-linecap="round"/><path d="M590 212 L622 235 L590 258" fill="none" stroke="#d97706" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="650" y="120" width="460" height="230" rx="22" fill="#23201c"/>
+<text x="880" y="195" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="38" fill="#f59e0b">Cloudflare DNS</text>
+<rect x="710" y="230" width="340" height="20" rx="10" fill="#57534e"/><rect x="750" y="268" width="260" height="20" rx="10" fill="#57534e"/>
+<text x="880" y="335" text-anchor="middle" font-family="sans-serif" font-size="26" fill="#faf6ef">A / CNAME / TXT / MX</text>
+<circle cx="1025" cy="105" r="72" fill="#d97706"/>
+<text x="1025" y="98" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="30" fill="#fff">每月</text>
+<text x="1025" y="140" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="36" fill="#fff">16 号</text>
+<text x="600" y="500" text-anchor="middle" font-family="Noto Serif CJK SC,serif" font-weight="bold" font-size="42" fill="#23201c">Yunamo 免费终身二级域名</text>
+</svg>

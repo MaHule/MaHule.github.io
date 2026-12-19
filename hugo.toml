@@ -6,7 +6,7 @@ summaryLength = 40
 
 [params]
   description = "每天进步一点点"
-  tagline = "收集有趣的 Skill、MCP、提示词，和 AI 的各种新玩法"
+  tagline = "收集有趣的 Skill、MCP、提示词、好用工具，和 AI 的各种新玩法"
   author = "MaHule"
 
 [[menu.main]]
@@ -30,9 +30,13 @@ summaryLength = 40
   url = "/ai-play/"
   weight = 5
 [[menu.main]]
+  name = "工具推荐"
+  url = "/tools/"
+  weight = 6
+[[menu.main]]
   name = "关于"
   url = "/about/"
-  weight = 6
+  weight = 7
 
 [markup.goldmark.renderer]
   unsafe = true
