@@ -1,6 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
-<rect width="1200" height="600" fill="#faf6ef"/><rect width="1200" height="18" fill="#2f9e44"/>
-<rect x="70" y="90" width="16" height="420" fill="#2f9e44"/>
-<text x="130" y="140" font-family="Noto Serif CJK SC,serif" font-size="34" fill="#2f9e44">Skill · 视频创作</text>
-<text x="130" y="250" font-family="Noto Serif CJK SC,serif" font-weight="bold" font-size="52" fill="#23201c"><tspan x="130" dy="0">explainer-video：等距插画科普短</tspan><tspan x="130" dy="72">片流水线</tspan></text>
-<text x="130" y="530" font-family="Noto Serif CJK SC,serif" font-size="30" fill="#8c8273">一小步 · AI 收藏夹</text></svg>
+<rect width="1200" height="600" fill="#faf6ef"/><rect width="1200" height="16" fill="#2f9e44"/>
+<polygon points="600,80 850,220 600,360 350,220" fill="#2f9e44" opacity=".25"/><polygon points="350,220 600,360 600,500 350,360" fill="#2f9e44" opacity=".55"/><polygon points="850,220 600,360 600,500 850,360" fill="#2f9e44"/><circle cx="600" cy="300" r="52" fill="#fff"/><circle cx="600" cy="300" r="24" fill="#23201c"/>
+<text x="600" y="545" text-anchor="middle" font-family="Noto Serif CJK SC,serif" font-weight="bold" font-size="40" fill="#23201c">explainer-video</text></svg>

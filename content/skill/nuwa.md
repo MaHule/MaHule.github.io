@@ -7,7 +7,7 @@ subcategory: "思维工具"
 icon: "🧬"
 description: "把芒格、费曼、MrBeast、张一鸣等人的心智模型蒸馏成 skill，拿来当审稿视角。"
 tags: ["思维模型","审稿"]
-image: "https://opengraph.githubassets.com/1/alchaincyf/nuwa-skill"
+image: "https://raw.githubusercontent.com/alchaincyf/nuwa-skill/main/assets/hero.gif"
 featured: true
 ---
 

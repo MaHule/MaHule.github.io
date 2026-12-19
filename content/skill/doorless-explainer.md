@@ -7,7 +7,7 @@ subcategory: "视频创作"
 icon: "🚪"
 description: "一句话：给科普视频换 3D 画风的风格库，132 种风格、真 3D 逐帧渲染，挑一种就能做样片。"
 tags: ["3D","科普","风格库"]
-image: "https://opengraph.githubassets.com/1/doorlessai/explainer-video"
+image: "https://doorlessai.github.io/explainer-video/readme/trailer-hero.webp"
 featured: false
 ---
 

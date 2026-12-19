@@ -1,6 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
-<rect width="1200" height="600" fill="#faf6ef"/><rect width="1200" height="18" fill="#e8821e"/>
-<rect x="70" y="90" width="16" height="420" fill="#e8821e"/>
-<text x="130" y="140" font-family="Noto Serif CJK SC,serif" font-size="34" fill="#e8821e">AI 玩法 · 长文精读</text>
-<text x="130" y="250" font-family="Noto Serif CJK SC,serif" font-weight="bold" font-size="52" fill="#23201c"><tspan x="130" dy="0">X 长文精读候选（2026-12-19）</tspan></text>
-<text x="130" y="530" font-family="Noto Serif CJK SC,serif" font-size="30" fill="#8c8273">一小步 · AI 收藏夹</text></svg>
+<rect width="1200" height="600" fill="#faf6ef"/><rect width="1200" height="16" fill="#e8821e"/>
+<rect x="430" y="60" width="340" height="400" rx="16" fill="#fff" stroke="#e8821e" stroke-width="6"/><rect x="480" y="120" width="240" height="26" rx="13" fill="#e8821e"/><rect x="480" y="180" width="200" height="18" rx="9" fill="#ccc"/><rect x="480" y="230" width="240" height="18" rx="9" fill="#ccc"/><rect x="480" y="280" width="160" height="18" rx="9" fill="#ccc"/><circle cx="760" cy="400" r="62" fill="#e8821e"/><path d="M730 400 l22 22 l42 -46" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round"/>
+<text x="600" y="545" text-anchor="middle" font-family="Noto Serif CJK SC,serif" font-weight="bold" font-size="40" fill="#23201c">X 长文精读候选（2026-12-19）</text></svg>

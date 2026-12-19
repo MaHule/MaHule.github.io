@@ -1,6 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
-<rect width="1200" height="600" fill="#faf6ef"/><rect width="1200" height="18" fill="#9754c7"/>
-<rect x="70" y="90" width="16" height="420" fill="#9754c7"/>
-<text x="130" y="140" font-family="Noto Serif CJK SC,serif" font-size="34" fill="#9754c7">提示词 · 文生视频</text>
-<text x="130" y="250" font-family="Noto Serif CJK SC,serif" font-weight="bold" font-size="52" fill="#23201c"><tspan x="130" dy="0">分镜运镜 + 人像防跑脸提示词</tspan></text>
-<text x="130" y="530" font-family="Noto Serif CJK SC,serif" font-size="30" fill="#8c8273">一小步 · AI 收藏夹</text></svg>
+<rect width="1200" height="600" fill="#faf6ef"/><rect width="1200" height="16" fill="#9754c7"/>
+<rect x="380" y="90" width="440" height="300" rx="24" fill="#fff" stroke="#9754c7" stroke-width="8"/><polygon points="560,170 560,310 680,240" fill="#9754c7"/><rect x="380" y="420" width="440" height="14" rx="7" fill="#9754c7" opacity=".35"/><rect x="380" y="420" width="260" height="14" rx="7" fill="#9754c7"/>
+<text x="600" y="545" text-anchor="middle" font-family="Noto Serif CJK SC,serif" font-weight="bold" font-size="40" fill="#23201c">分镜运镜 + 人像防跑脸提示词</text></svg>

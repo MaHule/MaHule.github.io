@@ -7,7 +7,7 @@ subcategory: "文字创作"
 icon: "🃏"
 description: "把文案直接排成小红书组图和公众号封面，省掉自己排版。"
 tags: ["小红书","公众号","排版"]
-image: "https://opengraph.githubassets.com/1/op7418/guizang-social-card-skill"
+image: "https://github.com/user-attachments/assets/d370abcc-1fc4-4de1-903a-09020a6556ce"
 featured: false
 ---
 

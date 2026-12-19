@@ -7,7 +7,7 @@ subcategory: "视频创作"
 icon: "📖"
 description: "一句话：纯代码做立体书翻开的纸艺场景，3D 纸模型一层层立起来，支持横屏竖屏 4K。"
 tags: ["纸艺","3D","立体书"]
-image: "https://opengraph.githubassets.com/1/xikhar/papercraft"
+image: "https://raw.githubusercontent.com/xikhar/papercraft/main/skills/papercraft/assets/gallery/motion/atlas.webp"
 featured: false
 ---
 

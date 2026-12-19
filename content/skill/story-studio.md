@@ -7,7 +7,7 @@ subcategory: "视频创作"
 icon: "🏛️"
 description: "选题→文案→配音→分镜→剪映草稿一条龙。和现有流水线重叠，先看不装。"
 tags: ["口播","历史"]
-image: "https://opengraph.githubassets.com/1/konlu/story-studio"
+image: "/images/covers/skill-story-studio.svg"
 featured: false
 ---
 

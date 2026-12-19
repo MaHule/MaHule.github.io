@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<rect width="1200" height="600" fill="#faf6ef"/><rect width="1200" height="16" fill="#2f9e44"/>
+<rect x="330" y="80" width="540" height="340" rx="20" fill="#23201c"/><circle cx="380" cy="120" r="12" fill="#e03131"/><circle cx="420" cy="120" r="12" fill="#f2b705"/><circle cx="460" cy="120" r="12" fill="#2f9e44"/><text x="380" y="220" font-family="monospace" font-size="44" fill="#7ee2a0">&lt;Composition /&gt;</text><text x="380" y="300" font-family="monospace" font-size="44" fill="#ffd43b">frame = 120</text><polygon points="760,330 760,400 820,365" fill="#2f9e44"/>
+<text x="600" y="545" text-anchor="middle" font-family="Noto Serif CJK SC,serif" font-weight="bold" font-size="40" fill="#23201c">Remotion 官方 Agent Skills（12 个）</text></svg>

@@ -8,7 +8,7 @@ icon: "🎬"
 description: "awesome-seedance-2-prompts：每条提示词都配成片效果，挑中复制改人物场景。另附 seedance2-skill 帮你写词。"
 tags: ["Seedance","提示词库"]
 aliases: ["/video-prompts/seedance-prompts/"]
-image: "https://opengraph.githubassets.com/1/YouMind-OpenLab/awesome-seedance-2-prompts"
+image: "https://raw.githubusercontent.com/YouMind-OpenLab/awesome-seedance-2-prompts/main/public/gallery-en.png"
 featured: true
 ---
 

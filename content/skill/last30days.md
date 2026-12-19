@@ -7,7 +7,7 @@ subcategory: "研究选题"
 icon: "🗞️"
 description: "Reddit/X/YouTube/TikTok/HN/Polymarket 最近 30 天在聊什么，一份简报讲清。选题雷达的海外补充源。"
 tags: ["选题","热点","研究"]
-image: "https://opengraph.githubassets.com/1/mvanhorn/last30days-skill"
+image: "https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/media/pr-assets/last30days-ad.gif"
 featured: true
 ---
 

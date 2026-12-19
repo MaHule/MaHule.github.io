@@ -7,7 +7,7 @@ subcategory: "互动图解"
 icon: "🧺"
 description: "一句话：手绘风彩色等距物件（洗衣机、水壶、抓娃娃机），能拖着转、能透视看内部原理。"
 tags: ["等距插画","互动","手绘"]
-image: "/images/covers/skill-colorfigures.svg"
+image: "https://april-zhu.com/colorfigures/og-2.jpg"
 featured: false
 ---
 

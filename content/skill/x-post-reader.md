@@ -7,7 +7,7 @@ subcategory: "研究选题"
 icon: "🐦"
 description: "一句话：不用登录、不用付费 API，读 X 单帖全文、长文、评论区、博主时间线，还能下原图原视频。"
 tags: ["X","推特","选题"]
-image: "https://opengraph.githubassets.com/1/escape9th/x-post-reader"
+image: "/images/covers/skill-x-post-reader.svg"
 featured: false
 ---
 

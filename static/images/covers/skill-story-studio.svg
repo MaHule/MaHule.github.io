@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<rect width="1200" height="600" fill="#faf6ef"/><rect width="1200" height="16" fill="#2f9e44"/>
+<rect x="380" y="90" width="440" height="300" rx="24" fill="#fff" stroke="#2f9e44" stroke-width="8"/><polygon points="560,170 560,310 680,240" fill="#2f9e44"/><rect x="380" y="420" width="440" height="14" rx="7" fill="#2f9e44" opacity=".35"/><rect x="380" y="420" width="260" height="14" rx="7" fill="#2f9e44"/>
+<text x="600" y="545" text-anchor="middle" font-family="Noto Serif CJK SC,serif" font-weight="bold" font-size="40" fill="#23201c">story-studio</text></svg>

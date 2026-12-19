@@ -7,7 +7,7 @@ subcategory: "互动图解"
 icon: "🔬"
 description: "一句话：把抽象概念画成一台精细的等距小机器，零件、读数、动画都有，适合文章和落地页配图。"
 tags: ["等距插画","SVG","图解"]
-image: "https://opengraph.githubassets.com/1/wheresryan22/anatomy"
+image: "https://raw.githubusercontent.com/wheresryan22/anatomy/main/.github/assets/raptor-engine-firing.webp"
 featured: false
 ---
 
