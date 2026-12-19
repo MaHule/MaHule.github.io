@@ -7,6 +7,7 @@ subcategory: "创作工具"
 icon: "🎞️"
 description: "LottieFiles 的 MCP，把 Lottie 动效导出成 MP4/GIF，做视频字幕动效时用得上。"
 tags: ["动效","Lottie"]
+image: "/images/covers/mcp-creator-mcp.svg"
 featured: false
 ---
 

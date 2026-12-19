@@ -7,6 +7,7 @@ subcategory: "视频创作"
 icon: "✏️"
 description: "一句话：把一个知识点做成手绘白板动画——贴纸逐个画出来、配音字幕封面文案一条龙。"
 tags: ["白板","手绘","科普"]
+image: "https://opengraph.githubassets.com/1/trustfuture/simon-skills"
 featured: false
 ---
 

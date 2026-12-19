@@ -25,6 +25,7 @@
   {{ range sort .Site.RegularPages.ByDate.Reverse "Params.featured" "desc" }}
   {{ if ne .RelPermalink "/about/" }}
   <article class="card" data-category="{{ .Params.category }}" data-text="{{ .Title }} {{ .Params.subcategory }} {{ .Description }} {{ delimit (.Params.tags | default slice) " " }}">
+    {{ $p := . }}{{ with .Params.image }}<a class="card-cover" href="{{ $p.RelPermalink }}"><img src="{{ . }}" alt="{{ $p.Title }}" loading="lazy"></a>{{ end }}
     <div class="card-top">
       <span class="card-icon">{{ .Params.icon | default "📌" }}</span>
       <span class="badge" data-cat="{{ .Params.category }}">{{ .Params.category }}</span>{{ with .Params.subcategory }}<span class="badge badge-sub">{{ . }}</span>{{ end }}

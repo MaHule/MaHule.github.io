@@ -7,6 +7,7 @@ subcategory: "开篇"
 icon: "👣"
 description: "旧博客换成新站。以后这里专门保存收集到的有趣 Skill、MCP、文生图/文生视频提示词，和 AI 的各种玩法。"
 tags: ["开篇"]
+image: "/images/covers/posts-hello.svg"
 featured: true
 ---
 

@@ -7,6 +7,7 @@ subcategory: "视频创作"
 icon: "🌊"
 description: "一句话：在终端里批量调用 Google Flow 的 Veo 生视频、Imagen/Nano Banana 生图，不用手点网页。"
 tags: ["Veo","生视频","命令行"]
+image: "https://opengraph.githubassets.com/1/ffroliva/gflow-cli"
 featured: false
 ---
 

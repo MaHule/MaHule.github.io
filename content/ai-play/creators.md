@@ -7,6 +7,7 @@ subcategory: "达人信息源"
 icon: "👥"
 description: "分享 Skill、MCP、提示词和 AI 玩法的中文与英文达人，找新收藏先看他们。"
 tags: ["达人","信息源"]
+image: "/images/covers/ai-play-creators.svg"
 featured: false
 ---
 

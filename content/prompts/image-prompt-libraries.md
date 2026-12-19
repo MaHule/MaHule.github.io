@@ -8,6 +8,7 @@ icon: "🎨"
 description: "GPT Image 提示词库、15 个提示词网站清单、prompts.chat——挑中复制改一改就能出图。"
 tags: ["生图","提示词库","海报"]
 aliases: ["/image-prompts/image-prompt-libraries/"]
+image: "/images/covers/prompts-image-prompt-libraries.svg"
 featured: true
 ---
 

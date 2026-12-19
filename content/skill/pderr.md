@@ -7,6 +7,7 @@ subcategory: "文字创作"
 icon: "📝"
 description: "一句话：写抖音/视频号文案的闭环方法——建模、规划、拆解、执行、审查、复盘，带对抗审查。"
 tags: ["短视频文案","脚本","抖音"]
+image: "https://opengraph.githubassets.com/1/feichanggege/pderr-short-video-skill"
 featured: false
 ---
 

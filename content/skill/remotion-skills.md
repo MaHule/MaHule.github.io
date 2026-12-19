@@ -7,6 +7,7 @@ subcategory: "视频创作"
 icon: "⚛️"
 description: "一句话：Remotion 官方出的 skill 包，教 Agent 用 React 正确写视频：建项目、写动画、渲染、字幕、地图。"
 tags: ["Remotion","React","官方"]
+image: "https://opengraph.githubassets.com/1/remotion-dev/skills"
 featured: false
 ---
 

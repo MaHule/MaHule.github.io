@@ -7,6 +7,7 @@ subcategory: "视频创作"
 icon: "🖼️"
 description: "用 HTML/CSS/JS 写画面、渲染 MP4，Remotion 的备选引擎，带 Agent skills。"
 tags: ["渲染","HTML"]
+image: "https://opengraph.githubassets.com/1/heygen-com/hyperframes"
 featured: false
 ---
 

@@ -7,6 +7,7 @@ subcategory: "合集总表"
 icon: "🧩"
 description: "收集到的 Skill 一览：内容/视频、研究选题、编程效率、好玩的。标注了安装命令和值不值得装。"
 tags: ["清单","合集"]
+image: "/images/covers/skill-skill-collection.svg"
 featured: true
 ---
 

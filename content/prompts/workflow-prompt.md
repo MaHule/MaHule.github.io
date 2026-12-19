@@ -8,6 +8,7 @@ icon: "♻️"
 description: "「分析我每天重复的任务，找出哪些可以自动化。」让 AI 帮你盘点自己的重复劳动。"
 tags: ["工作流","自动化","提示词"]
 aliases: ["/ai-play/workflow-prompt/"]
+image: "/images/covers/prompts-workflow-prompt.svg"
 featured: false
 ---
 

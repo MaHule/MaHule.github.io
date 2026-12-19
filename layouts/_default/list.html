@@ -16,6 +16,7 @@
 <section class="card-grid" id="cards">
   {{ range .Pages.ByDate.Reverse }}
   <article class="card" data-category="{{ .Params.subcategory }}" data-text="{{ .Title }} {{ .Params.subcategory }} {{ .Description }} {{ delimit (.Params.tags | default slice) " " }}">
+    {{ $p := . }}{{ with .Params.image }}<a class="card-cover" href="{{ $p.RelPermalink }}"><img src="{{ . }}" alt="{{ $p.Title }}" loading="lazy"></a>{{ end }}
     <div class="card-top">
       <span class="card-icon">{{ .Params.icon | default "📌" }}</span>
       <span class="badge" data-cat="{{ .Params.category }}">{{ .Params.category }}</span>

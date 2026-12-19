@@ -8,6 +8,7 @@ icon: "🎥"
 description: "100 组分镜运镜提示词（首帧词+运镜词），和人像视频防跑脸的要点：锁参考图、按秒写动作、列避免项。"
 tags: ["运镜","分镜","保脸"]
 aliases: ["/video-prompts/camera-and-face/"]
+image: "/images/covers/prompts-camera-and-face.svg"
 featured: false
 ---
 

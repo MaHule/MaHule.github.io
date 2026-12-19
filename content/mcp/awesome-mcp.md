@@ -7,6 +7,7 @@ subcategory: "目录索引"
 icon: "🗂️"
 description: "找新 MCP 先翻这个目录。记住原则：常驻 3–5 个就够，每个都吃上下文。"
 tags: ["目录","索引"]
+image: "https://opengraph.githubassets.com/1/punkpeye/awesome-mcp-servers"
 featured: false
 ---
 

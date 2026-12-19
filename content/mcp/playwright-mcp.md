@@ -7,6 +7,7 @@ subcategory: "浏览器自动化"
 icon: "🌐"
 description: "微软官方 MCP，AI 能打开网页、点击、填表、截图。已有浏览器工具的话增量有限。"
 tags: ["浏览器","微软"]
+image: "https://opengraph.githubassets.com/1/microsoft/playwright-mcp"
 featured: false
 ---
 

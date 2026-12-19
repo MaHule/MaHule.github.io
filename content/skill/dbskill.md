@@ -7,6 +7,7 @@ subcategory: "文字创作"
 icon: "🩺"
 description: "40 个中文 skill：判选题价值、查标题封面开头、看逐字稿哪里观众会划走、发布风险检查。"
 tags: ["中文内容","选题","标题"]
+image: "https://opengraph.githubassets.com/1/dontbesilent2025/dbskill"
 featured: true
 ---
 

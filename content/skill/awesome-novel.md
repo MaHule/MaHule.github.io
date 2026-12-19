@@ -7,6 +7,7 @@ subcategory: "文字创作"
 icon: "📚"
 description: "一句话：从设定、卷纲、章纲到逐章写作归档，9 个分工 Agent 陪你写长篇网文。"
 tags: ["小说","网文","写作"]
+image: "https://opengraph.githubassets.com/1/modoojunko/awesome-novel-agent"
 featured: false
 ---
 

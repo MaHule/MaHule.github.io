@@ -7,6 +7,7 @@ subcategory: "效率工具"
 icon: "📦"
 description: "一句话：让 Agent 操作中国移动云盘（和彩云/139云盘）——上传下载、分享、相册与文件管理。"
 tags: ["网盘","移动云盘","文件"]
+image: "/images/covers/skill-cm-cloud-manage.svg"
 featured: false
 ---
 

@@ -7,6 +7,7 @@ subcategory: "视频创作"
 icon: "🌀"
 description: "一句话：日式透视错觉风——长焦把街景压成平面插画，再展开成纵深 3D，循环播放停不下来。"
 tags: ["透视错觉","循环","插画"]
+image: "https://opengraph.githubassets.com/1/dotslashsimran/simcraft"
 featured: false
 ---
 

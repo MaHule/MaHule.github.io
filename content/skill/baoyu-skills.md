@@ -7,6 +7,7 @@ subcategory: "文字创作"
 icon: "✍️"
 description: "小红书、信息图、封面、漫画、字幕提取等 20+ skill，只装需要的那个。"
 tags: ["小红书","图文","封面"]
+image: "https://opengraph.githubassets.com/1/jimliu/baoyu-skills"
 featured: false
 ---
 

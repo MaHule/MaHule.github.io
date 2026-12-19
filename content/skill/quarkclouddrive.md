@@ -7,6 +7,7 @@ subcategory: "效率工具"
 icon: "☁️"
 description: "一句话：让 Agent 直接操作夸克网盘——上传下载、分享转存、批量重命名、文件总结问答。"
 tags: ["网盘","夸克","文件"]
+image: "/images/covers/skill-quarkclouddrive.svg"
 featured: false
 ---
 

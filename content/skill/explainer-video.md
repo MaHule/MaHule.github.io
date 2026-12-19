@@ -7,6 +7,7 @@ subcategory: "视频创作"
 icon: "🧊"
 description: "一句话：给一个「X 是怎么工作的」主题，输出 60–90 秒等距插画动画+中文配音+字幕成片。"
 tags: ["科普","等距插画","流水线"]
+image: "/images/covers/skill-explainer-video.svg"
 featured: false
 ---
 
