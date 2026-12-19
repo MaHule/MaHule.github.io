@@ -1,0 +1,31 @@
+# 部署时 GitHub Actions 会用 Pages 的真实地址覆盖 baseURL，
+# 这里的占位地址只影响本地预览，推送前可改成你的站点地址。
+baseURL = "https://mahule.github.io/"
+languageCode = "zh-CN"
+title = "我的博客"
+enableRobotsTXT = true
+
+[params]
+  description = "记录与分享"
+  author = "MaHule"
+
+[[menu.main]]
+  name = "首页"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  name = "文章"
+  url = "/posts/"
+  weight = 2
+
+[[menu.main]]
+  name = "关于"
+  url = "/about/"
+  weight = 3
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  style = "github"
