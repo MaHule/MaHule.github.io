@@ -5,7 +5,7 @@ draft: false
 category: "Skill"
 subcategory: "视频创作"
 icon: "🏛️"
-description: "选题→文案→配音→分镜→剪映草稿一条龙。和现有流水线重叠，先看不装。"
+description: "选题→文案→配音→分镜→剪映草稿一条龙，适合做历史/人物口播的人。"
 tags: ["口播","历史"]
 image: "/images/covers/skill-story-studio.svg"
 featured: false
